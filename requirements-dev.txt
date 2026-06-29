@@ -1,0 +1,8 @@
+# Development / test-only dependencies.
+#
+# Install with:  pip install -r requirements-dev.txt
+-r requirements.txt
+
+pytest>=7.4        # test runner for the gradient-checking suite
+torch>=2.0         # correctness ORACLE only (tests/test_pytorch_oracle.py).
+                   # Never imported by the engine; tests skip cleanly without it.

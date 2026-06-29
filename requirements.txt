@@ -1,0 +1,7 @@
+# Runtime dependencies.
+#
+# The autograd engine itself (engine.py, nn.py, optim.py) is PURE PYTHON and
+# needs nothing here -- these are only for the demo and the graph visualizer.
+numpy>=1.24        # demo dataset + plotting arrays (never used for gradients)
+matplotlib>=3.7    # loss curve and decision-boundary plots
+graphviz>=0.20     # Python wrapper for the Graphviz `dot` system binary (viz.py)
